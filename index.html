@@ -1,0 +1,2076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MD. ABDUR RAUF — Textile Engineer CV</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Outfit:wght@200;300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --gold: #C9A84C;
+  --gold-light: #E2C46E;
+  --gold-pale: #F5E6C0;
+  --gold-dim: rgba(201,168,76,0.15);
+  --navy: #08122A;
+  --navy-mid: #102040;
+  --navy-light: #1A3560;
+  --navy-glow: rgba(26,53,96,0.8);
+  --teal: #0A7070;
+  --teal-light: #13AAAA;
+  --teal-pale: rgba(19,170,170,0.12);
+  --cream: #F8F3EA;
+  --cream-dark: #EDE4D2;
+  --white: #FFFFFF;
+  --text: #1C1C3A;
+  --text-mid: #424265;
+  --text-soft: #7070A0;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #06091A;
+  font-family: 'Outfit', sans-serif;
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Ambient BG */
+body::before {
+  content:'';
+  position:fixed;
+  inset:0;
+  background:
+    radial-gradient(ellipse 60% 40% at 15% 10%, rgba(201,168,76,0.07) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 50% at 85% 90%, rgba(13,110,110,0.07) 0%, transparent 60%),
+    radial-gradient(ellipse 80% 30% at 50% 50%, rgba(26,53,96,0.08) 0%, transparent 70%);
+  pointer-events:none;
+  z-index:0;
+}
+
+.cv-outer {
+  width:100%;
+  max-width:1000px;
+  position:relative;
+  z-index:1;
+  box-shadow: 0 30px 100px rgba(0,0,0,0.8);
+}
+
+/* ══════════════════════════════════
+   BUYERS TICKER STRIP
+══════════════════════════════════ */
+.buyers-strip {
+  background: linear-gradient(90deg, var(--navy) 0%, #0D1E40 50%, var(--navy) 100%);
+  border-bottom: 1px solid rgba(201,168,76,0.3);
+  padding: 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.buyers-strip::before,
+.buyers-strip::after {
+  content:'';
+  position:absolute;
+  top:0; bottom:0;
+  width:80px;
+  z-index:2;
+  pointer-events:none;
+}
+.buyers-strip::before { left:0; background: linear-gradient(to right, var(--navy), transparent); }
+.buyers-strip::after  { right:0; background: linear-gradient(to left, var(--navy), transparent); }
+
+.buyers-label-tag {
+  position:absolute;
+  left:16px; top:50%;
+  transform:translateY(-50%);
+  z-index:3;
+  font-size:0.6rem;
+  font-weight:700;
+  letter-spacing:0.2em;
+  text-transform:uppercase;
+  color:var(--gold);
+  white-space:nowrap;
+  background: var(--navy);
+  padding: 0 10px 0 0;
+}
+
+.ticker-track {
+  display:flex;
+  width:max-content;
+  animation: tickerScroll 28s linear infinite;
+  padding: 10px 0;
+}
+
+.ticker-track:hover { animation-play-state: paused; }
+
+@keyframes tickerScroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.buyer-logo-item {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding: 6px 22px;
+  border-right: 1px solid rgba(201,168,76,0.1);
+  flex-shrink:0;
+  transition: all 0.3s;
+}
+
+.buyer-logo-item .bname {
+  font-weight:800;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  font-size:0.72rem;
+  white-space:nowrap;
+  transition: all 0.3s;
+}
+
+/* Brand colors */
+.b-hm     .bname { color:#e50010; }
+.b-zara   .bname { color:#e8e0cc; font-style:italic; }
+.b-burberry .bname { color:#c9a84c; font-family:'Cormorant Garamond',serif; font-size:0.85rem; }
+.b-cos    .bname { color:#b0a090; letter-spacing:0.25em; }
+.b-arket  .bname { color:#c0b8a8; letter-spacing:0.2em; }
+.b-ca     .bname { color:#e8a020; }
+.b-soliver .bname { color:#c8d0e0; }
+.b-esprit .bname { color:#e83030; font-style:italic; }
+.b-next   .bname { color:#c8c0b0; letter-spacing:0.15em; }
+.b-mango  .bname { color:#d4c090; font-family:'Cormorant Garamond',serif; font-size:0.9rem; }
+.b-primark .bname { color:#0070c8; }
+.b-newlook .bname { color:#e040a0; }
+.b-volcom .bname { color:#e0e0e0; }
+.b-lc    .bname { color:#e8c020; }
+.b-otto  .bname { color:#e83820; }
+.b-gb    .bname { color:#a0d060; }
+.b-stanley .bname { color:#80c0a0; }
+
+.buyer-logo-item:hover .bname { filter: brightness(1.4); transform: scale(1.08); }
+
+/* ══════════════════════════════════
+   HERO
+══════════════════════════════════ */
+.hero {
+  background: linear-gradient(140deg, #08122A 0%, #102040 45%, #0C1830 100%);
+  padding: 46px 55px 0;
+  position:relative;
+  overflow:hidden;
+}
+
+/* Geometric deco lines */
+.hero-deco {
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  overflow:hidden;
+}
+.hero-deco span {
+  position:absolute;
+  display:block;
+  background: linear-gradient(to bottom, transparent, rgba(201,168,76,0.18), transparent);
+  width:1px;
+  height:300%;
+  top:-50%;
+}
+.hero-deco span:nth-child(1) { right:18%; transform:rotate(12deg); }
+.hero-deco span:nth-child(2) { right:24%; transform:rotate(12deg); opacity:0.5; }
+.hero-deco span:nth-child(3) { right:28%; transform:rotate(12deg); opacity:0.25; }
+.hero-deco span:nth-child(4) { left:45%; transform:rotate(-8deg); opacity:0.12; }
+
+/* Gold orb */
+.hero-orb {
+  position:absolute;
+  top:-80px; right:-80px;
+  width:350px; height:350px;
+  border-radius:50%;
+  background: radial-gradient(circle, rgba(201,168,76,0.12) 0%, transparent 65%);
+  pointer-events:none;
+}
+.hero-orb2 {
+  position:absolute;
+  bottom:-100px; left:35%;
+  width:400px; height:250px;
+  border-radius:50%;
+  background: radial-gradient(circle, rgba(13,110,110,0.08) 0%, transparent 65%);
+  pointer-events:none;
+}
+
+.hero-inner {
+  position:relative;
+  z-index:2;
+  display:grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 38px;
+  align-items: flex-start;
+}
+
+/* Photo */
+.photo-wrap {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:10px;
+  animation: fadeDown 0.8s ease both 0.1s;
+}
+
+@keyframes fadeDown {
+  from { opacity:0; transform:translateY(-20px); }
+  to   { opacity:1; transform:translateY(0); }
+}
+
+.photo-ring {
+  width:148px; height:148px;
+  border-radius:50%;
+  padding:3px;
+  background: conic-gradient(var(--gold), var(--teal-light), var(--gold-light), var(--teal), var(--gold));
+  box-shadow: 0 0 35px rgba(201,168,76,0.45), 0 0 70px rgba(201,168,76,0.18), inset 0 0 20px rgba(0,0,0,0.3);
+  animation: rotateBorder 6s linear infinite;
+  position:relative;
+}
+@keyframes rotateBorder {
+  from { background: conic-gradient(from 0deg, var(--gold), var(--teal-light), var(--gold-light), var(--teal), var(--gold)); }
+  to   { background: conic-gradient(from 360deg, var(--gold), var(--teal-light), var(--gold-light), var(--teal), var(--gold)); }
+}
+
+.photo-ring img {
+  width:100%; height:100%;
+  border-radius:50%;
+  object-fit:cover;
+  object-position: center top;
+  display:block;
+  border: 3px solid var(--navy);
+}
+
+.photo-status {
+  display:flex; align-items:center; gap:5px;
+  font-size:0.62rem; font-weight:700;
+  color:var(--teal-light);
+  background:rgba(13,110,110,0.15);
+  border:1px solid rgba(19,170,170,0.3);
+  padding:3px 10px; border-radius:20px;
+  letter-spacing:0.1em; text-transform:uppercase;
+}
+.status-dot {
+  width:6px; height:6px; border-radius:50%;
+  background:var(--teal-light);
+  animation: blink 1.5s infinite;
+}
+@keyframes blink { 0%,100%{opacity:1;} 50%{opacity:0.2;} }
+
+/* Hero text */
+.hero-text {
+  padding-top: 6px;
+  animation: fadeDown 0.8s ease both 0.2s;
+}
+
+.hero-pretitle {
+  font-size:0.65rem;
+  font-weight:700;
+  letter-spacing:0.25em;
+  text-transform:uppercase;
+  color:var(--teal-light);
+  margin-bottom:6px;
+}
+
+.hero-name {
+  font-family:'Playfair Display', serif;
+  font-size:3.2rem;
+  font-weight:900;
+  color:var(--white);
+  line-height:1;
+  letter-spacing:0.03em;
+  text-shadow: 0 3px 25px rgba(201,168,76,0.25);
+}
+.hero-name .first { color: var(--gold-light); }
+
+.hero-subtitle {
+  font-family:'Cormorant Garamond', serif;
+  font-size:1.25rem;
+  font-weight:300;
+  font-style:italic;
+  color:rgba(255,255,255,0.65);
+  letter-spacing:0.18em;
+  margin:8px 0 18px;
+}
+
+.hero-rule {
+  display:flex; align-items:center; gap:12px;
+  margin-bottom:20px;
+}
+/* PGD Badge */
+.pgd-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(120deg, rgba(201,168,76,0.12), rgba(19,170,170,0.1));
+  border: 1px solid rgba(201,168,76,0.35);
+  border-radius: 10px;
+  padding: 9px 14px;
+  margin: 10px 0 16px;
+  position: relative;
+  overflow: hidden;
+  max-width: 100%;
+}
+.pgd-badge::before {
+  content:'';
+  position:absolute; inset:0;
+  background: linear-gradient(90deg, transparent, rgba(201,168,76,0.06), transparent);
+  animation: pgdShimmer 2.5s ease-in-out infinite;
+}
+@keyframes pgdShimmer {
+  0%  { transform: translateX(-100%); }
+  100%{ transform: translateX(100%); }
+}
+.pgd-icon { font-size: 20px; flex-shrink:0; }
+.pgd-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex:1;
+}
+.pgd-label {
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--teal-light);
+}
+.pgd-value {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: rgba(255,255,255,0.9);
+  letter-spacing: 0.02em;
+  font-family: 'Outfit', sans-serif;
+}
+.pgd-live {
+  font-size: 0.55rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  color: var(--gold);
+  background: rgba(201,168,76,0.12);
+  border: 1px solid rgba(201,168,76,0.3);
+  padding: 3px 7px;
+  border-radius: 6px;
+  white-space: nowrap;
+  flex-shrink:0;
+  animation: livePulse 2s ease-in-out infinite;
+}
+@keyframes livePulse {
+  0%,100%{ opacity:1; }
+  50%{ opacity:0.5; }
+}
+
+.rule-line {
+  height:1px;
+  background: linear-gradient(to right, var(--gold), var(--teal-light));
+  flex:1;
+  max-width:100px;
+}
+.rule-diamond {
+  width:8px; height:8px;
+  background:var(--gold);
+  transform:rotate(45deg);
+  flex-shrink:0;
+  box-shadow:0 0 8px rgba(201,168,76,0.6);
+}
+
+.contact-grid {
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:8px;
+}
+.contact-pill {
+  display:flex; align-items:center; gap:8px;
+  font-size:0.77rem;
+  color:rgba(255,255,255,0.7);
+  font-weight:400;
+  padding:7px 12px;
+  border-radius:8px;
+  background:rgba(255,255,255,0.04);
+  border:1px solid rgba(255,255,255,0.08);
+  transition: all 0.3s;
+}
+.contact-pill:hover {
+  background:rgba(201,168,76,0.1);
+  border-color:rgba(201,168,76,0.3);
+  color:var(--gold-light);
+}
+.cp-icon {
+  width:26px; height:26px; border-radius:6px;
+  background:rgba(201,168,76,0.12);
+  border:1px solid rgba(201,168,76,0.25);
+  display:flex; align-items:center; justify-content:center;
+  font-size:11px; flex-shrink:0; color:var(--gold);
+}
+
+/* Experience badge */
+.exp-badge-wrap {
+  display:flex; flex-direction:column; align-items:center; gap:8px;
+  padding-top: 10px;
+  animation: fadeDown 0.8s ease both 0.3s;
+}
+
+.exp-badge {
+  width:100px; height:100px; border-radius:50%;
+  background: linear-gradient(135deg, var(--gold) 0%, #8B6520 100%);
+  box-shadow: 0 5px 25px rgba(201,168,76,0.55), 0 0 0 3px rgba(201,168,76,0.2);
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+}
+.exp-num {
+  font-family:'Playfair Display', serif;
+  font-size:2rem; font-weight:900;
+  color:var(--navy); line-height:1;
+}
+.exp-lbl {
+  font-size:0.5rem; font-weight:800;
+  text-transform:uppercase; letter-spacing:0.08em;
+  color:var(--navy-mid); text-align:center; line-height:1.3;
+}
+
+.mini-stats {
+  display:grid; gap:6px; width:100%;
+}
+.mini-stat {
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(201,168,76,0.15);
+  border-radius:8px;
+  padding:7px 12px;
+  text-align:center;
+}
+.ms-num {
+  font-family:'Playfair Display', serif;
+  font-size:1.1rem; font-weight:700;
+  color:var(--gold-light); display:block; line-height:1;
+}
+.ms-lbl {
+  font-size:0.58rem; font-weight:500;
+  color:rgba(255,255,255,0.45);
+  text-transform:uppercase; letter-spacing:0.08em;
+}
+
+/* ══════════════════════════════════
+   BUYERS SHOWCASE (below hero)
+══════════════════════════════════ */
+.buyers-showcase {
+  background: linear-gradient(90deg, #0A1A38, #0E2248, #0A1A38);
+  padding: 16px 55px;
+  border-top: 1px solid rgba(201,168,76,0.2);
+  border-bottom: 3px solid var(--gold);
+  position:relative;
+}
+
+.bs-title {
+  font-size:0.58rem;
+  font-weight:700;
+  letter-spacing:0.25em;
+  text-transform:uppercase;
+  color:rgba(201,168,76,0.6);
+  text-align:center;
+  margin-bottom:12px;
+}
+
+.bs-grid {
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  justify-content:center;
+  align-items:center;
+}
+
+.bs-item {
+  padding:5px 14px;
+  border-radius:4px;
+  font-weight:800;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  font-size:0.68rem;
+  border:1px solid;
+  transition: all 0.25s;
+  cursor:default;
+}
+.bs-item:hover { transform:translateY(-2px); filter:brightness(1.3); box-shadow:0 4px 14px rgba(0,0,0,0.3); }
+
+.bs-hm      { color:#e50010; border-color:rgba(229,0,16,0.3); background:rgba(229,0,16,0.06); }
+.bs-zara    { color:#e8ddc8; border-color:rgba(232,221,200,0.25); background:rgba(232,221,200,0.05); font-style:italic; font-family:'Cormorant Garamond',serif; font-size:0.82rem; }
+.bs-burberry{ color:#C9A84C; border-color:rgba(201,168,76,0.35); background:rgba(201,168,76,0.08); font-family:'Cormorant Garamond',serif; font-size:0.82rem; letter-spacing:0.15em; }
+.bs-cos     { color:#b8b0a0; border-color:rgba(184,176,160,0.25); background:rgba(184,176,160,0.05); letter-spacing:0.25em; }
+.bs-arket   { color:#c4bdb0; border-color:rgba(196,189,176,0.25); background:rgba(196,189,176,0.04); letter-spacing:0.2em; }
+.bs-ca      { color:#e8a020; border-color:rgba(232,160,32,0.3); background:rgba(232,160,32,0.07); }
+.bs-soliver { color:#a0b8d0; border-color:rgba(160,184,208,0.25); background:rgba(160,184,208,0.05); }
+.bs-esprit  { color:#f04040; border-color:rgba(240,64,64,0.3); background:rgba(240,64,64,0.06); font-style:italic; }
+.bs-next    { color:#d0c8b8; border-color:rgba(208,200,184,0.25); background:rgba(208,200,184,0.05); letter-spacing:0.18em; }
+.bs-mango   { color:#d4b870; border-color:rgba(212,184,112,0.3); background:rgba(212,184,112,0.06); font-family:'Cormorant Garamond',serif; font-size:0.82rem; }
+.bs-primark { color:#2090e0; border-color:rgba(32,144,224,0.3); background:rgba(32,144,224,0.06); }
+.bs-newlook { color:#e040b0; border-color:rgba(224,64,176,0.3); background:rgba(224,64,176,0.06); }
+.bs-volcom  { color:#d8d8d8; border-color:rgba(216,216,216,0.2); background:rgba(216,216,216,0.04); }
+.bs-lc      { color:#f0c818; border-color:rgba(240,200,24,0.3); background:rgba(240,200,24,0.06); }
+.bs-otto    { color:#f03818; border-color:rgba(240,56,24,0.3); background:rgba(240,56,24,0.06); }
+.bs-gb      { color:#90d050; border-color:rgba(144,208,80,0.3); background:rgba(144,208,80,0.06); }
+.bs-stanley { color:#80c8a8; border-color:rgba(128,200,168,0.3); background:rgba(128,200,168,0.06); }
+
+/* ══════════════════════════════════
+   BODY LAYOUT
+══════════════════════════════════ */
+.cv-body {
+  display:grid;
+  grid-template-columns: 290px 1fr;
+  background: var(--cream);
+}
+
+/* ══════════════════════════════════
+   SIDEBAR
+══════════════════════════════════ */
+.sidebar {
+  background: linear-gradient(175deg, #0E1E40 0%, #091628 60%, #07121E 100%);
+  padding: 32px 24px 40px;
+  position:relative;
+  overflow:hidden;
+}
+
+/* Subtle texture */
+.sidebar::before {
+  content:'';
+  position:absolute; inset:0;
+  background-image: radial-gradient(circle at 1px 1px, rgba(201,168,76,0.05) 1px, transparent 0);
+  background-size: 24px 24px;
+  pointer-events:none;
+}
+
+.sb-section { margin-bottom:28px; position:relative; z-index:1; }
+
+.sb-title {
+  font-size:0.6rem; font-weight:800;
+  letter-spacing:0.22em; text-transform:uppercase;
+  color:var(--gold);
+  display:flex; align-items:center; gap:8px;
+  margin-bottom:14px;
+}
+.sb-title::after {
+  content:''; flex:1; height:1px;
+  background:linear-gradient(to right, rgba(201,168,76,0.4), transparent);
+}
+
+/* Competency */
+.comp-card {
+  display:flex; align-items:flex-start; gap:9px;
+  padding:9px 11px; border-radius:7px;
+  background:rgba(255,255,255,0.03);
+  border:1px solid rgba(201,168,76,0.08);
+  margin-bottom:7px;
+  transition: all 0.3s; cursor:default;
+}
+.comp-card:hover {
+  background:rgba(201,168,76,0.09);
+  border-color:rgba(201,168,76,0.25);
+  transform:translateX(3px);
+}
+.comp-dot {
+  width:5px; height:5px; border-radius:50%;
+  background:var(--gold); flex-shrink:0;
+  margin-top:6px;
+  box-shadow:0 0 5px rgba(201,168,76,0.7);
+}
+.comp-text { font-size:0.74rem; color:rgba(255,255,255,0.78); line-height:1.45; font-weight:400; }
+
+/* Skill bars */
+.skill-item { margin-bottom:11px; }
+.skill-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:5px; }
+.skill-name { font-size:0.72rem; color:rgba(255,255,255,0.75); font-weight:500; }
+.skill-pct { font-size:0.65rem; color:var(--gold); font-weight:700; }
+.skill-bar-bg {
+  height:5px; border-radius:3px;
+  background:rgba(255,255,255,0.08);
+  overflow:hidden;
+}
+.skill-bar-fill {
+  height:100%; border-radius:3px;
+  background:linear-gradient(to right, var(--gold), var(--teal-light));
+  animation: barGrow 1.2s ease both;
+  transform-origin:left;
+}
+@keyframes barGrow { from{width:0;} }
+
+/* Tech tags */
+.tech-section { margin-bottom:14px; }
+.tech-cat-hd {
+  font-size:0.65rem; font-weight:700;
+  letter-spacing:0.1em; text-transform:uppercase;
+  margin-bottom:7px; display:flex; align-items:center; gap:6px;
+}
+.tc-wet   { color:var(--teal-light); }
+.tc-dry   { color:var(--gold); }
+.tc-dye   { color:#c880e8; }
+.tag-cloud { display:flex; flex-wrap:wrap; gap:5px; }
+.ttag {
+  font-size:0.65rem; padding:3px 8px;
+  border-radius:20px; font-weight:500;
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.1);
+  color:rgba(255,255,255,0.7);
+  transition:all 0.25s; cursor:default;
+}
+.ttag.wet:hover  { background:rgba(19,170,170,0.2); border-color:var(--teal-light); color:#fff; }
+.ttag.dry:hover  { background:rgba(201,168,76,0.2); border-color:var(--gold); color:#fff; }
+.ttag.dye:hover  { background:rgba(200,128,232,0.2); border-color:#c880e8; color:#fff; }
+
+/* Education */
+.edu-card {
+  padding:12px 12px 10px;
+  border-radius:7px;
+  background:rgba(255,255,255,0.03);
+  border-left:3px solid;
+  margin-bottom:9px;
+  transition:all 0.3s; cursor:default;
+}
+.edu-card.bsc { border-color:var(--gold); }
+.edu-card.hsc { border-color:var(--teal-light); }
+.edu-card.ssc { border-color:#c880e8; }
+.edu-card:hover { background:rgba(255,255,255,0.06); transform:translateX(2px); }
+.edu-deg { font-size:0.77rem; font-weight:700; color:var(--gold-light); line-height:1.3; }
+.edu-inst { font-size:0.68rem; color:rgba(255,255,255,0.5); font-style:italic; margin-top:2px; }
+.edu-row { display:flex; justify-content:space-between; align-items:center; margin-top:7px; }
+.edu-yr { font-size:0.65rem; color:rgba(255,255,255,0.4); font-weight:500; }
+.edu-gpa {
+  font-size:0.7rem; font-weight:800;
+  padding:2px 8px; border-radius:10px;
+}
+.edu-gpa.g1 { background:rgba(201,168,76,0.2); color:var(--gold-light); }
+.edu-gpa.g2 { background:rgba(19,170,170,0.2); color:var(--teal-light); }
+.edu-gpa.g3 { background:rgba(200,128,232,0.2); color:#c880e8; }
+
+/* Personal */
+.pers-grid { display:grid; gap:7px; }
+.pers-row { display:flex; gap:8px; align-items:flex-start; }
+.pers-lbl {
+  font-size:0.62rem; font-weight:700;
+  color:rgba(201,168,76,0.65);
+  letter-spacing:0.06em; text-transform:uppercase;
+  white-space:nowrap; min-width:74px; padding-top:1px;
+}
+.pers-val { font-size:0.73rem; color:rgba(255,255,255,0.72); font-weight:400; }
+
+/* ══════════════════════════════════
+   MAIN
+══════════════════════════════════ */
+.main { padding:32px 38px 40px; background:var(--cream); }
+
+.sec { margin-bottom:32px; }
+
+.sec-hd {
+  display:flex; align-items:center; gap:12px;
+  margin-bottom:18px;
+}
+.sec-icon {
+  width:38px; height:38px; border-radius:10px;
+  background:linear-gradient(135deg, var(--navy), var(--navy-light));
+  display:flex; align-items:center; justify-content:center;
+  font-size:17px; flex-shrink:0;
+  box-shadow:0 4px 12px rgba(8,18,42,0.3);
+}
+.sec-tw { flex:1; }
+.sec-title {
+  font-family:'Playfair Display', serif;
+  font-size:1.15rem; font-weight:700;
+  color:var(--navy); letter-spacing:0.02em;
+}
+.sec-line {
+  height:2px; margin-top:4px;
+  background:linear-gradient(to right, var(--gold), var(--teal-light), rgba(0,0,0,0));
+}
+
+/* Profile */
+.profile-card {
+  background:var(--white);
+  border-radius:10px; padding:20px 24px;
+  border-left:4px solid var(--gold);
+  box-shadow:0 3px 14px rgba(0,0,0,0.06);
+  position:relative; overflow:hidden;
+}
+.profile-card::before {
+  content:'\201C';
+  position:absolute; top:-10px; left:14px;
+  font-family:'Cormorant Garamond',serif;
+  font-size:6rem; color:rgba(201,168,76,0.1);
+  line-height:1; pointer-events:none;
+  font-style:italic;
+}
+.profile-text {
+  font-size:0.87rem; line-height:1.85;
+  color:var(--text-mid); font-weight:300; position:relative; z-index:1;
+}
+.profile-text strong { color:var(--navy); font-weight:600; }
+
+.profile-highlights {
+  display:flex; flex-wrap:wrap; gap:7px; margin-top:14px;
+}
+.ph-tag {
+  font-size:0.68rem; font-weight:600;
+  padding:4px 11px; border-radius:20px;
+  background:linear-gradient(135deg, rgba(8,18,42,0.07), rgba(26,53,96,0.07));
+  border:1px solid rgba(8,18,42,0.12);
+  color:var(--navy-light);
+  letter-spacing:0.04em;
+}
+
+/* Timeline */
+.timeline { position:relative; padding-left:24px; }
+.timeline::before {
+  content:''; position:absolute;
+  left:7px; top:0; bottom:0; width:2px;
+  background:linear-gradient(to bottom, var(--gold), var(--teal), rgba(0,0,0,0));
+}
+
+.tl-item {
+  position:relative; margin-bottom:18px;
+  animation: fadeRight 0.6s ease both;
+}
+.tl-item:nth-child(1){animation-delay:0.1s;}
+.tl-item:nth-child(2){animation-delay:0.2s;}
+.tl-item:nth-child(3){animation-delay:0.3s;}
+.tl-item:nth-child(4){animation-delay:0.4s;}
+
+@keyframes fadeRight {
+  from{opacity:0;transform:translateX(-10px);}
+  to{opacity:1;transform:translateX(0);}
+}
+
+.tl-dot {
+  position:absolute; left:-20px; top:16px;
+  width:14px; height:14px; border-radius:50%;
+  background:var(--gold);
+  border:2px solid var(--cream-dark);
+  box-shadow:0 0 0 3px rgba(201,168,76,0.25);
+  z-index:1;
+}
+.tl-item.current .tl-dot {
+  background:var(--teal-light);
+  box-shadow:0 0 0 3px rgba(19,170,170,0.3), 0 0 12px rgba(19,170,170,0.4);
+  animation:dotPulse 2s ease infinite;
+}
+@keyframes dotPulse {
+  0%,100%{box-shadow:0 0 0 3px rgba(19,170,170,0.3),0 0 12px rgba(19,170,170,0.4);}
+  50%{box-shadow:0 0 0 6px rgba(19,170,170,0.15),0 0 20px rgba(19,170,170,0.5);}
+}
+
+.tl-card {
+  background:var(--white);
+  border-radius:10px; padding:16px 18px;
+  border:1px solid rgba(0,0,0,0.06);
+  box-shadow:0 2px 10px rgba(0,0,0,0.04);
+  transition:all 0.3s; cursor:default;
+  position:relative; overflow:hidden;
+}
+.tl-card::before {
+  content:''; position:absolute;
+  left:0; top:0; bottom:0; width:3px;
+  background:linear-gradient(to bottom, var(--gold), var(--teal));
+}
+.tl-item.current .tl-card::before { background:linear-gradient(to bottom, var(--teal-light), var(--gold)); }
+.tl-card:hover {
+  box-shadow:0 8px 24px rgba(0,0,0,0.1);
+  transform:translateY(-2px);
+  border-color:rgba(201,168,76,0.25);
+}
+
+.tl-top { display:flex; justify-content:space-between; align-items:flex-start; gap:10px; margin-bottom:4px; }
+.tl-role {
+  font-family:'Playfair Display',serif;
+  font-size:1rem; font-weight:700; color:var(--navy);
+}
+.tl-period {
+  font-size:0.68rem; color:rgba(255,255,255,0.88);
+  background:linear-gradient(135deg, var(--navy), var(--navy-light));
+  padding:4px 10px; border-radius:20px;
+  white-space:nowrap; font-weight:600; flex-shrink:0;
+}
+.tl-item.current .tl-period { background:linear-gradient(135deg, var(--teal), var(--teal-light)); }
+.tl-company { font-size:0.82rem; font-weight:700; color:var(--gold); margin-bottom:2px; }
+.tl-loc { font-size:0.72rem; color:var(--text-soft); font-style:italic; }
+.tl-badge {
+  display:inline-flex; align-items:center; gap:5px;
+  font-size:0.62rem; font-weight:700; text-transform:uppercase;
+  letter-spacing:0.1em; color:var(--teal);
+  background:rgba(13,110,110,0.1);
+  border:1px solid rgba(13,110,110,0.3);
+  padding:3px 9px; border-radius:20px; margin-top:7px;
+}
+.tl-badge::before {
+  content:''; width:6px; height:6px; border-radius:50%;
+  background:var(--teal); animation:blink 1.5s infinite;
+}
+
+/* Achievement */
+.achieve-card {
+  background:var(--white); border-radius:10px;
+  padding:22px 24px;
+  border:1px solid rgba(201,168,76,0.18);
+  box-shadow:0 3px 16px rgba(0,0,0,0.06);
+  position:relative; overflow:hidden;
+}
+.achieve-card::after {
+  content:''; position:absolute;
+  top:-30px; right:-30px; width:180px; height:180px;
+  border-radius:50%;
+  background:radial-gradient(circle, rgba(201,168,76,0.08) 0%, transparent 70%);
+  pointer-events:none;
+}
+.ach-sub {
+  font-size:0.68rem; font-weight:700;
+  letter-spacing:0.12em; text-transform:uppercase;
+  color:var(--teal); margin-bottom:4px;
+}
+.ach-title {
+  font-family:'Playfair Display',serif;
+  font-size:1.05rem; font-weight:700; color:var(--navy);
+  margin-bottom:14px;
+}
+.ach-list { display:grid; gap:10px; }
+.ach-row {
+  display:flex; align-items:flex-start; gap:10px;
+  font-size:0.82rem; color:var(--text-mid); line-height:1.65;
+}
+.ach-bullet {
+  width:22px; height:22px; border-radius:50%; flex-shrink:0;
+  background:linear-gradient(135deg, var(--gold), #8B6520);
+  display:flex; align-items:center; justify-content:center;
+  color:white; font-size:10px; font-weight:700; margin-top:1px;
+}
+.buyer-row {
+  display:flex; align-items:center; gap:8px;
+  margin-top:14px; flex-wrap:wrap;
+}
+.br-lbl { font-size:0.65rem; font-weight:700; color:var(--text-soft); text-transform:uppercase; letter-spacing:0.1em; }
+.br-chip {
+  font-size:0.68rem; font-weight:800;
+  padding:3px 11px; border-radius:4px;
+  letter-spacing:0.06em; text-transform:uppercase;
+}
+.brc-hm  { background:rgba(229,0,16,0.08); color:#e50010; border:1px solid rgba(229,0,16,0.25); }
+.brc-hm2 { background:rgba(232,160,32,0.08); color:#C9A84C; border:1px solid rgba(201,168,76,0.3); }
+.brc-zara { background:rgba(232,221,200,0.08); color:#9a9080; border:1px solid rgba(232,221,200,0.2); font-style:italic; }
+
+/* Duties grid */
+.duties-grid { display:grid; grid-template-columns:1fr 1fr; gap:11px; }
+.duty-card {
+  background:var(--white); border-radius:9px;
+  padding:14px 16px;
+  border:1px solid rgba(0,0,0,0.05);
+  box-shadow:0 2px 8px rgba(0,0,0,0.04);
+  transition:all 0.3s; cursor:default; position:relative;
+}
+.duty-card::after {
+  content:''; position:absolute;
+  bottom:0; left:0; right:0; height:2px; border-radius:0 0 9px 9px;
+  opacity:0; transition:opacity 0.3s;
+}
+.duty-card.d1::after { background:linear-gradient(to right, var(--teal), var(--teal-light)); }
+.duty-card.d2::after { background:linear-gradient(to right, var(--gold), var(--gold-light)); }
+.duty-card.d3::after { background:linear-gradient(to right, #c880e8, #e0a8f8); }
+.duty-card.d4::after { background:linear-gradient(to right, #4080e8, #80b0f8); }
+.duty-card.d5::after { background:linear-gradient(to right, #e85040, #f09080); }
+.duty-card.d6::after { background:linear-gradient(to right, #40b840, #80d880); }
+.duty-card:hover { box-shadow:0 7px 20px rgba(0,0,0,0.08); transform:translateY(-2px); }
+.duty-card:hover::after { opacity:1; }
+
+.duty-hd { display:flex; align-items:center; gap:8px; margin-bottom:8px; }
+.duty-ico {
+  width:32px; height:32px; border-radius:7px;
+  display:flex; align-items:center; justify-content:center;
+  font-size:15px; flex-shrink:0;
+}
+.duty-lbl { font-size:0.8rem; font-weight:700; color:var(--navy); }
+.duty-desc { font-size:0.74rem; color:var(--text-mid); line-height:1.6; font-weight:300; }
+.duty-tags { display:flex; flex-wrap:wrap; gap:4px; margin-top:8px; }
+.dtag {
+  font-size:0.6rem; padding:2px 7px;
+  border-radius:10px; font-weight:600;
+  background:rgba(0,0,0,0.04);
+  color:var(--text-soft);
+  border:1px solid rgba(0,0,0,0.07);
+}
+
+/* ══════════════════════════════════
+   FOOTER
+══════════════════════════════════ */
+.cv-footer {
+  background:linear-gradient(135deg, var(--navy) 0%, #0D1E3A 100%);
+  padding:20px 55px;
+  display:flex; justify-content:space-between; align-items:center;
+  border-top:2px solid var(--gold);
+}
+.footer-decl {
+  font-size:0.72rem; color:rgba(255,255,255,0.4);
+  font-family:'Cormorant Garamond',serif; font-style:italic; letter-spacing:0.04em; max-width:420px;
+}
+.footer-sig-wrap { text-align:right; }
+.footer-sig {
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.9rem; font-style:italic;
+  color:var(--gold-light); letter-spacing:0.05em; line-height:1;
+}
+.footer-sig-lbl { font-size:0.6rem; color:rgba(255,255,255,0.35); letter-spacing:0.12em; text-transform:uppercase; margin-top:3px; }
+
+/* Reveal animations */
+.reveal {
+  opacity:0; transform:translateY(16px);
+  animation:revealUp 0.6s ease forwards;
+}
+.r1{animation-delay:0.1s;} .r2{animation-delay:0.2s;} .r3{animation-delay:0.3s;}
+.r4{animation-delay:0.4s;} .r5{animation-delay:0.5s;} .r6{animation-delay:0.6s;}
+@keyframes revealUp { to{opacity:1;transform:translateY(0);} }
+
+/* Scrollbar */
+::-webkit-scrollbar{width:5px;}
+::-webkit-scrollbar-track{background:#06091A;}
+::-webkit-scrollbar-thumb{background:var(--gold);border-radius:3px;}
+
+/* ══════════════════════════════════
+   TABLET (max 860px)
+══════════════════════════════════ */
+@media(max-width:860px){
+  .cv-outer{ max-width:100%; }
+  .hero{ padding:36px 28px 0; }
+  .hero-inner{ grid-template-columns:auto 1fr; gap:22px; }
+  .exp-badge-wrap{ display:none; }
+  .hero-name{ font-size:2.2rem; }
+  .buyers-showcase{ padding:14px 28px; }
+  .cv-body{ grid-template-columns:240px 1fr; }
+  .sidebar{ padding:28px 18px; }
+  .main{ padding:28px 24px; }
+  .duties-grid{ grid-template-columns:1fr; }
+  .cv-footer{ padding:18px 28px; }
+}
+
+/* ══════════════════════════════════
+   MOBILE (max 600px) — Full overhaul
+══════════════════════════════════ */
+@media(max-width:600px){
+  body{ padding:0; background:#06091A; }
+  .cv-outer{ border-radius:0; box-shadow:none; }
+
+  /* --- Ticker --- */
+  .buyers-strip{ padding:0; }
+  .buyers-label-tag{ font-size:0.52rem; }
+
+  /* --- Hero --- */
+  .hero{ padding:28px 18px 20px; }
+  .hero-deco{ display:none; }
+  .hero-orb, .hero-orb2{ display:none; }
+  .hero-inner{
+    display:flex; flex-direction:column;
+    align-items:center; text-align:center;
+    gap:16px;
+  }
+  .photo-wrap{ margin:0 auto; }
+  .photo-ring{ width:110px; height:110px; }
+  .photo-status{ font-size:0.58rem; }
+
+  .hero-text{ width:100%; }
+  .hero-pretitle{ font-size:0.58rem; letter-spacing:0.15em; text-align:center; }
+  .hero-name{ font-size:1.85rem; letter-spacing:0.02em; text-align:center; }
+  .hero-subtitle{ font-size:1rem; text-align:center; }
+
+  .pgd-badge{
+    flex-direction:column; align-items:center;
+    text-align:center; gap:6px; padding:10px 12px;
+    width:100%;
+  }
+  .pgd-value{ font-size:0.73rem; }
+  .pgd-live{ font-size:0.52rem; }
+
+  .hero-rule{ justify-content:center; }
+
+  .contact-grid{
+    grid-template-columns:1fr;
+    gap:7px;
+  }
+  .contact-pill{ font-size:0.72rem; padding:7px 10px; }
+  .cp-icon{ width:22px; height:22px; font-size:10px; }
+
+  .exp-badge-wrap{ display:none; }
+
+  /* --- Buyer showcase --- */
+  .buyers-showcase{ padding:12px 16px; }
+  .bs-title{ font-size:0.55rem; margin-bottom:9px; }
+  .bs-grid{ gap:6px; }
+  .bs-item{ font-size:0.6rem; padding:4px 10px; }
+
+  /* --- Body layout: stack sidebar below main --- */
+  .cv-body{
+    display:flex; flex-direction:column;
+  }
+  /* Move sidebar AFTER main on mobile */
+  .sidebar{ order:2; padding:24px 18px 32px; }
+  .main{ order:1; padding:22px 16px 24px; }
+
+  /* --- Sidebar --- */
+  .sb-title{ font-size:0.58rem; }
+  .comp-card{ padding:8px 10px; }
+  .comp-text{ font-size:0.72rem; }
+  .skill-name{ font-size:0.7rem; }
+  .skill-pct{ font-size:0.63rem; }
+  .tech-cat-hd{ font-size:0.62rem; }
+  .ttag{ font-size:0.62rem; padding:3px 7px; }
+  .edu-deg{ font-size:0.74rem; }
+  .edu-inst{ font-size:0.65rem; }
+  .edu-gpa{ font-size:0.66rem; }
+  .pers-lbl{ font-size:0.6rem; min-width:66px; }
+  .pers-val{ font-size:0.7rem; }
+
+  /* --- Main sections --- */
+  .sec-hd{ gap:9px; margin-bottom:14px; }
+  .sec-icon{ width:32px; height:32px; font-size:15px; border-radius:8px; }
+  .sec-title{ font-size:1rem; }
+
+  .profile-card{ padding:16px 14px; }
+  .profile-text{ font-size:0.82rem; line-height:1.75; }
+  .profile-highlights{ gap:5px; }
+  .ph-tag{ font-size:0.62rem; padding:3px 9px; }
+
+  /* Timeline */
+  .timeline{ padding-left:18px; }
+  .tl-dot{ left:-15px; width:12px; height:12px; top:14px; }
+  .tl-card{ padding:13px 14px; }
+  .tl-role{ font-size:0.92rem; }
+  .tl-period{ font-size:0.62rem; padding:3px 8px; }
+  .tl-company{ font-size:0.78rem; }
+  .tl-loc{ font-size:0.68rem; }
+  .tl-badge{ font-size:0.58rem; padding:2px 7px; }
+
+  /* Achievement */
+  .achieve-card{ padding:16px 14px; }
+  .ach-sub{ font-size:0.62rem; }
+  .ach-title{ font-size:0.95rem; margin-bottom:10px; }
+  .ach-row{ font-size:0.78rem; gap:8px; }
+  .ach-bullet{ width:18px; height:18px; font-size:9px; }
+  .br-chip{ font-size:0.62rem; padding:2px 8px; }
+
+  /* Duties */
+  .duties-grid{ grid-template-columns:1fr; gap:9px; }
+  .duty-card{ padding:12px 13px; }
+  .duty-lbl{ font-size:0.76rem; }
+  .duty-desc{ font-size:0.7rem; }
+  .dtag{ font-size:0.58rem; }
+
+  /* Footer */
+  .cv-footer{
+    flex-direction:column; gap:10px;
+    padding:16px 18px; text-align:center;
+  }
+  .footer-decl{ font-size:0.68rem; max-width:100%; }
+  .footer-sig{ font-size:1.5rem; }
+
+  /* AI Chat Widget */
+  .ai-fab{ bottom:20px; right:20px; width:54px; height:54px; }
+  .ai-fab svg{ width:24px; height:24px; }
+
+  .ai-chat-window{
+    bottom:86px; right:10px; left:10px;
+    width:auto; max-height:70vh;
+    border-radius:16px;
+  }
+  .chat-messages{ max-height:260px; }
+  .msg-bubble{ font-size:0.77rem; }
+  .chat-input{ font-size:0.77rem; }
+  .chat-hd-name{ font-size:0.85rem; }
+  .sugg-chip{ font-size:0.62rem; padding:4px 9px; }
+}
+</style>
+</head>
+<body>
+<div class="cv-outer">
+
+  <!-- ═══ BUYER TICKER ═══ -->
+  <div class="buyers-strip">
+    <div class="buyers-label-tag">Buyers ◆</div>
+    <div class="ticker-track">
+      <!-- first copy -->
+      <div class="buyer-logo-item b-hm"><span class="bname">H&amp;M</span></div>
+      <div class="buyer-logo-item b-zara"><span class="bname">ZARA INDITEX</span></div>
+      <div class="buyer-logo-item b-burberry"><span class="bname">BURBERRY</span></div>
+      <div class="buyer-logo-item b-cos"><span class="bname">COS</span></div>
+      <div class="buyer-logo-item b-arket"><span class="bname">ARKET</span></div>
+      <div class="buyer-logo-item b-ca"><span class="bname">C&amp;A</span></div>
+      <div class="buyer-logo-item b-soliver"><span class="bname">S.OLIVER</span></div>
+      <div class="buyer-logo-item b-esprit"><span class="bname">ESPRIT</span></div>
+      <div class="buyer-logo-item b-next"><span class="bname">NEXT</span></div>
+      <div class="buyer-logo-item b-mango"><span class="bname">MANGO</span></div>
+      <div class="buyer-logo-item b-primark"><span class="bname">PRIMARK</span></div>
+      <div class="buyer-logo-item b-newlook"><span class="bname">NEW LOOK</span></div>
+      <div class="buyer-logo-item b-volcom"><span class="bname">VOLCOM</span></div>
+      <div class="buyer-logo-item b-lc"><span class="bname">LC WAIKIKI</span></div>
+      <div class="buyer-logo-item b-otto"><span class="bname">OTTO</span></div>
+      <div class="buyer-logo-item b-gb"><span class="bname">GB</span></div>
+      <div class="buyer-logo-item b-stanley"><span class="bname">STANLEY STELLA</span></div>
+      <!-- duplicate for seamless loop -->
+      <div class="buyer-logo-item b-hm"><span class="bname">H&amp;M</span></div>
+      <div class="buyer-logo-item b-zara"><span class="bname">ZARA INDITEX</span></div>
+      <div class="buyer-logo-item b-burberry"><span class="bname">BURBERRY</span></div>
+      <div class="buyer-logo-item b-cos"><span class="bname">COS</span></div>
+      <div class="buyer-logo-item b-arket"><span class="bname">ARKET</span></div>
+      <div class="buyer-logo-item b-ca"><span class="bname">C&amp;A</span></div>
+      <div class="buyer-logo-item b-soliver"><span class="bname">S.OLIVER</span></div>
+      <div class="buyer-logo-item b-esprit"><span class="bname">ESPRIT</span></div>
+      <div class="buyer-logo-item b-next"><span class="bname">NEXT</span></div>
+      <div class="buyer-logo-item b-mango"><span class="bname">MANGO</span></div>
+      <div class="buyer-logo-item b-primark"><span class="bname">PRIMARK</span></div>
+      <div class="buyer-logo-item b-newlook"><span class="bname">NEW LOOK</span></div>
+      <div class="buyer-logo-item b-volcom"><span class="bname">VOLCOM</span></div>
+      <div class="buyer-logo-item b-lc"><span class="bname">LC WAIKIKI</span></div>
+      <div class="buyer-logo-item b-otto"><span class="bname">OTTO</span></div>
+      <div class="buyer-logo-item b-gb"><span class="bname">GB</span></div>
+      <div class="buyer-logo-item b-stanley"><span class="bname">STANLEY STELLA</span></div>
+    </div>
+  </div>
+
+  <!-- ═══ HERO ═══ -->
+  <div class="hero">
+    <div class="hero-deco">
+      <span></span><span></span><span></span><span></span>
+    </div>
+    <div class="hero-orb"></div>
+    <div class="hero-orb2"></div>
+    <div class="hero-inner">
+
+      <!-- Photo -->
+      <div class="photo-wrap">
+        <div class="photo-ring">
+          <img src="https://i.ibb.co.com/Hf9LMLZT/1764263467480.png" alt="Md. Abdur Rauf"
+               onerror="this.style.display='none';this.parentElement.innerHTML+='<div style=\'width:100%;height:100%;border-radius:50%;background:linear-gradient(135deg,#1A3560,#0A1628);display:flex;align-items:center;justify-content:center;font-family:Cormorant Garamond,serif;font-size:52px;color:#C9A84C;font-weight:700;\'>AR</div>'">
+        </div>
+        <div class="photo-status">
+          <div class="status-dot"></div> Available
+        </div>
+      </div>
+
+      <!-- Name / Contact -->
+      <div class="hero-text">
+        <div class="hero-pretitle">Textile Engineer · Garment Washing & Dyeing</div>
+        <div class="hero-name">
+          <span class="first">MD. ABDUR</span> RAUF
+        </div>
+        <div class="hero-subtitle">8+ Years of Industrial Excellence</div>
+        <div class="pgd-badge">
+          <div class="pgd-icon">🎓</div>
+          <div class="pgd-text">
+            <span class="pgd-label">Currently Pursuing</span>
+            <span class="pgd-value">PGD in Garments Business &nbsp;·&nbsp; IBA, University of Dhaka</span>
+          </div>
+          <div class="pgd-live">ONGOING</div>
+        </div>
+        <div class="hero-rule">
+          <div class="rule-line"></div>
+          <div class="rule-diamond"></div>
+          <div class="rule-line"></div>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-pill">
+            <div class="cp-icon">📍</div>
+            Shyampur, Dhaka-1204, Bangladesh
+          </div>
+          <div class="contact-pill">
+            <div class="cp-icon">📞</div>
+            +880 1928-212314
+          </div>
+          <div class="contact-pill">
+            <div class="cp-icon">✉</div>
+            Abdurrauf205@gmail.com
+          </div>
+          <div class="contact-pill">
+            <div class="cp-icon">🎓</div>
+            BSc Textile Engineering · DIU 2016
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div class="exp-badge-wrap">
+        <div class="exp-badge">
+          <div class="exp-num">8.5</div>
+          <div class="exp-lbl">Years<br>Exp.</div>
+        </div>
+        <div class="mini-stats">
+          <div class="mini-stat">
+            <span class="ms-num">4</span>
+            <span class="ms-lbl">Companies</span>
+          </div>
+          <div class="mini-stat">
+            <span class="ms-num">17</span>
+            <span class="ms-lbl">Buyers</span>
+          </div>
+          <div class="mini-stat">
+            <span class="ms-num">3+</span>
+            <span class="ms-lbl">Innovations</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ═══ BUYER SHOWCASE ═══ -->
+  <div class="buyers-showcase">
+    <div class="bs-title">◆ &nbsp; Global Buyer Portfolio &nbsp; ◆</div>
+    <div class="bs-grid">
+      <div class="bs-item bs-hm">H&amp;M</div>
+      <div class="bs-item bs-zara">ZARA INDITEX</div>
+      <div class="bs-item bs-burberry">BURBERRY</div>
+      <div class="bs-item bs-cos">COS</div>
+      <div class="bs-item bs-arket">ARKET</div>
+      <div class="bs-item bs-ca">C&amp;A</div>
+      <div class="bs-item bs-soliver">S.OLIVER</div>
+      <div class="bs-item bs-esprit">ESPRIT</div>
+      <div class="bs-item bs-next">NEXT</div>
+      <div class="bs-item bs-mango">MANGO</div>
+      <div class="bs-item bs-primark">PRIMARK</div>
+      <div class="bs-item bs-newlook">NEW LOOK</div>
+      <div class="bs-item bs-volcom">VOLCOM</div>
+      <div class="bs-item bs-lc">LC WAIKIKI</div>
+      <div class="bs-item bs-otto">OTTO</div>
+      <div class="bs-item bs-gb">GB</div>
+      <div class="bs-item bs-stanley">STANLEY STELLA</div>
+    </div>
+  </div>
+
+  <!-- ═══ BODY ═══ -->
+  <div class="cv-body">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+      <div class="sb-section reveal r1">
+        <div class="sb-title">Core Competencies</div>
+        <div class="comp-card"><div class="comp-dot"></div><div class="comp-text">Advanced Garment Washing & Finishing Techniques</div></div>
+        <div class="comp-card"><div class="comp-dot"></div><div class="comp-text">Sustainable Chemical & Water Resource Management</div></div>
+        <div class="comp-card"><div class="comp-dot"></div><div class="comp-text">EU & Global Buyer Quality Compliance</div></div>
+        <div class="comp-card"><div class="comp-dot"></div><div class="comp-text">Production Planning & Throughput Optimization</div></div>
+        <div class="comp-card"><div class="comp-dot"></div><div class="comp-text">Technical Costing & Feasibility Analysis</div></div>
+        <div class="comp-card"><div class="comp-dot"></div><div class="comp-text">SOP Development & Process Standardization</div></div>
+        <div class="comp-card"><div class="comp-dot"></div><div class="comp-text">Natural Mordant R&D & Industrial Scaling</div></div>
+        <div class="comp-card"><div class="comp-dot"></div><div class="comp-text">Cross-Departmental Supervision & Reporting</div></div>
+      </div>
+
+      <div class="sb-section reveal r2">
+        <div class="sb-title">Proficiency Levels</div>
+        <div class="skill-item">
+          <div class="skill-header"><span class="skill-name">Wet Processing</span><span class="skill-pct">98%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:98%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header"><span class="skill-name">Dry Processing</span><span class="skill-pct">95%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:95%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header"><span class="skill-name">Dyeing Formulation</span><span class="skill-pct">92%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:92%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header"><span class="skill-name">Quality Compliance</span><span class="skill-pct">96%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:96%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header"><span class="skill-name">Production Planning</span><span class="skill-pct">88%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:88%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header"><span class="skill-name">Chemical Management</span><span class="skill-pct">94%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:94%"></div></div>
+        </div>
+      </div>
+
+      <div class="sb-section reveal r3">
+        <div class="sb-title">Technical Arsenal</div>
+
+        <div class="tech-section">
+          <div class="tech-cat-hd tc-wet">💧 Wet Processing</div>
+          <div class="tag-cloud">
+            <span class="ttag wet">Enzyme Wash</span>
+            <span class="ttag wet">Stone Wash</span>
+            <span class="ttag wet">Acid Wash</span>
+            <span class="ttag wet">Bleaching</span>
+            <span class="ttag wet">Potassium Wash</span>
+            <span class="ttag wet">Towel Wash</span>
+            <span class="ttag wet">Super White</span>
+            <span class="ttag wet">Random Wash</span>
+          </div>
+        </div>
+
+        <div class="tech-section">
+          <div class="tech-cat-hd tc-dry">⚙️ Dry Processing</div>
+          <div class="tag-cloud">
+            <span class="ttag dry">Whisker</span>
+            <span class="ttag dry">PP Spray</span>
+            <span class="ttag dry">Resin Dip</span>
+            <span class="ttag dry">Grinding</span>
+            <span class="ttag dry">3D Crinkle</span>
+            <span class="ttag dry">Scraping</span>
+            <span class="ttag dry">Tagging</span>
+            <span class="ttag dry">KMnO₄ Spray</span>
+            <span class="ttag dry">Crumpling</span>
+            <span class="ttag dry">Damage Ctrl</span>
+          </div>
+        </div>
+
+        <div class="tech-section">
+          <div class="tech-cat-hd tc-dye">🎨 Dyeing Methods</div>
+          <div class="tag-cloud">
+            <span class="ttag dye">Reactive</span>
+            <span class="ttag dye">Direct</span>
+            <span class="ttag dye">Pigment</span>
+            <span class="ttag dye">Sulphur</span>
+            <span class="ttag dye">Discharge</span>
+            <span class="ttag dye">Cool Pigment</span>
+            <span class="ttag dye">Dip Dye</span>
+            <span class="ttag dye">Tie Dye</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="sb-section reveal r4">
+        <div class="sb-title">Education</div>
+        <div class="edu-card bsc" style="border-color:var(--teal-light);background:rgba(19,170,170,0.06);">
+          <div class="edu-deg" style="color:var(--teal-light);">PGD — Garments Business</div>
+          <div class="edu-inst">IBA, University of Dhaka</div>
+          <div class="edu-row">
+            <span class="edu-yr">Currently Pursuing</span>
+            <span class="edu-gpa g2" style="animation:livePulse 2s infinite;">ONGOING</span>
+          </div>
+        </div>
+        <div class="edu-card bsc">
+          <div class="edu-deg">BSc in Textile Engineering</div>
+          <div class="edu-inst">Daffodil International University (DIU)</div>
+          <div class="edu-row">
+            <span class="edu-yr">Graduated 2016</span>
+            <span class="edu-gpa g1">CGPA 3.14</span>
+          </div>
+        </div>
+        <div class="edu-card hsc">
+          <div class="edu-deg">HSC — Science</div>
+          <div class="edu-inst">Higher Secondary Education</div>
+          <div class="edu-row">
+            <span class="edu-yr">Science Stream</span>
+            <span class="edu-gpa g2">GPA 3.90</span>
+          </div>
+        </div>
+        <div class="edu-card ssc">
+          <div class="edu-deg">SSC — Science</div>
+          <div class="edu-inst">Secondary Education</div>
+          <div class="edu-row">
+            <span class="edu-yr">Science Stream</span>
+            <span class="edu-gpa g3">GPA 4.44</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="sb-section reveal r5">
+        <div class="sb-title">Personal Details</div>
+        <div class="pers-grid">
+          <div class="pers-row"><span class="pers-lbl">DOB</span><span class="pers-val">15 February 1994</span></div>
+          <div class="pers-row"><span class="pers-lbl">Gender</span><span class="pers-val">Male</span></div>
+          <div class="pers-row"><span class="pers-lbl">Nationality</span><span class="pers-val">Bangladeshi</span></div>
+          <div class="pers-row"><span class="pers-lbl">Religion</span><span class="pers-val">Islam</span></div>
+          <div class="pers-row"><span class="pers-lbl">District</span><span class="pers-val">Pabna</span></div>
+          <div class="pers-row"><span class="pers-lbl">Father</span><span class="pers-val">Md. Amir Hossain</span></div>
+          <div class="pers-row"><span class="pers-lbl">Mother</span><span class="pers-val">Rubia Begum</span></div>
+          <div class="pers-row"><span class="pers-lbl">Languages</span><span class="pers-val">Bengali (Native), English (Professional)</span></div>
+        </div>
+      </div>
+
+    </div><!-- /sidebar -->
+
+    <!-- MAIN -->
+    <div class="main">
+
+      <!-- Professional Profile -->
+      <div class="sec reveal r1">
+        <div class="sec-hd">
+          <div class="sec-icon">👤</div>
+          <div class="sec-tw">
+            <div class="sec-title">Professional Profile</div>
+            <div class="sec-line"></div>
+          </div>
+        </div>
+        <div class="profile-card">
+          <div class="profile-text">
+            A results-oriented <strong>Textile Engineer</strong> with specialized expertise in advanced garment washing technologies, large-scale production optimization, <strong>sustainable chemical management</strong>, and compliance with European buyer standards. Demonstrates extensive experience in maintaining stringent quality requirements, driving operational excellence, and implementing effective process control within <strong>high-volume industrial washing facilities</strong>. Proven track record of leading cross-functional teams, innovating sustainable washing processes, and managing production for <strong>17 global buyers</strong> including luxury brands such as Burberry, Zara Inditex, H&amp;M, COS, and Arket. Committed to reducing synthetic chemical dependency while maintaining reproducible, commercial-grade garment quality.
+          </div>
+          <div class="profile-highlights">
+            <span class="ph-tag">🏭 High-Volume Production</span>
+            <span class="ph-tag">🌿 Sustainable Chemistry</span>
+            <span class="ph-tag">🎯 EU Buyer Compliance</span>
+            <span class="ph-tag">🔬 Natural Mordant R&D</span>
+            <span class="ph-tag">📊 Process Standardization</span>
+            <span class="ph-tag">👥 Team Leadership</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Experience -->
+      <div class="sec reveal r2">
+        <div class="sec-hd">
+          <div class="sec-icon">💼</div>
+          <div class="sec-tw">
+            <div class="sec-title">Professional Experience</div>
+            <div class="sec-line"></div>
+          </div>
+        </div>
+        <div class="timeline">
+
+          <div class="tl-item current">
+            <div class="tl-dot"></div>
+            <div class="tl-card">
+              <div class="tl-top">
+                <div class="tl-role">Sr. Executive</div>
+                <div class="tl-period">Nov 2024 — Present</div>
+              </div>
+              <div class="tl-company">Fakir Apparels Ltd. — Washing Unit</div>
+              <div class="tl-loc">📍 Enayetnagar, Fatullah, Narayangonj</div>
+              <div class="tl-badge">Currently Active</div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-card">
+              <div class="tl-top">
+                <div class="tl-role">Sr. Officer</div>
+                <div class="tl-period">Aug 2023 — Nov 2024</div>
+              </div>
+              <div class="tl-company">Fakir Fashion Ltd. — Washing Unit</div>
+              <div class="tl-loc">📍 Dohargoan, Baliapara, Rupgonj, Narayangonj</div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-card">
+              <div class="tl-top">
+                <div class="tl-role">Production Officer</div>
+                <div class="tl-period">Feb 2022 — Jul 2023</div>
+              </div>
+              <div class="tl-company">Islam Knit Designs Ltd. — Islam Group</div>
+              <div class="tl-loc">📍 Zarun, Konabari, Gazipur</div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-card">
+              <div class="tl-top">
+                <div class="tl-role">Assistant Production Officer</div>
+                <div class="tl-period">Nov 2017 — Jan 2022</div>
+              </div>
+              <div class="tl-company">Hamza Washing & Garments Dyeing Plant — DBL Group</div>
+              <div class="tl-loc">📍 Nayapara, Kashimpur, Gazipur</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Key Achievement -->
+      <div class="sec reveal r3">
+        <div class="sec-hd">
+          <div class="sec-icon">🏆</div>
+          <div class="sec-tw">
+            <div class="sec-title">Key Industrial Implementation</div>
+            <div class="sec-line"></div>
+          </div>
+        </div>
+        <div class="achieve-card">
+          <div class="ach-sub">Industrial Innovation · Fakir Apparels Ltd., Narayanganj, Bangladesh</div>
+          <div class="ach-title">Natural Mordant Development & Bulk Production Scaling</div>
+          <div class="ach-list">
+            <div class="ach-row">
+              <div class="ach-bullet">✓</div>
+              Successfully developed natural mordants derived from betel nut, banana peel, and guava leaves — a pioneering eco-innovation in industrial garment washing.
+            </div>
+            <div class="ach-row">
+              <div class="ach-bullet">✓</div>
+              Implemented the process at industrial scale, seamlessly transitioning from controlled lab trials to full bulk production with zero quality compromise.
+            </div>
+            <div class="ach-row">
+              <div class="ach-bullet">✓</div>
+              Achieved stable shade fixation and reproducibility suitable for commercial garment washing, meeting tight buyer color tolerances.
+            </div>
+            <div class="ach-row">
+              <div class="ach-bullet">✓</div>
+              Contributed to significant reduction in synthetic mordant dependency, advancing environmental compliance and supporting sustainability mandates of global buyers.
+            </div>
+          </div>
+          <div class="buyer-row">
+            <span class="br-lbl">Aligned Buyers:</span>
+            <span class="br-chip brc-hm">H&amp;M</span>
+            <span class="br-chip brc-hm2">BURBERRY</span>
+            <span class="br-chip brc-zara">ZARA</span>
+            <span class="br-chip brc-hm" style="color:#b0a090;border-color:rgba(184,176,160,0.3);background:rgba(184,176,160,0.06);">COS</span>
+            <span class="br-chip brc-hm" style="color:#80c8a8;border-color:rgba(128,200,168,0.3);background:rgba(128,200,168,0.06);">STANLEY STELLA</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Duties -->
+      <div class="sec reveal r4">
+        <div class="sec-hd">
+          <div class="sec-icon">📋</div>
+          <div class="sec-tw">
+            <div class="sec-title">Key Duties & Responsibilities</div>
+            <div class="sec-line"></div>
+          </div>
+        </div>
+        <div class="duties-grid">
+
+          <div class="duty-card d1">
+            <div class="duty-hd">
+              <div class="duty-ico" style="background:rgba(19,170,170,0.1);">💧</div>
+              <div class="duty-lbl">Wet Processes</div>
+            </div>
+            <div class="duty-desc">Monitor and follow up on all garment wet treatments ensuring process parameters are met at every stage.</div>
+            <div class="duty-tags">
+              <span class="dtag">Enzyme Wash</span>
+              <span class="dtag">Stone Enzyme</span>
+              <span class="dtag">Bleaching</span>
+              <span class="dtag">Acid Wash</span>
+              <span class="dtag">Potassium Wash</span>
+              <span class="dtag">Towel Wash</span>
+            </div>
+          </div>
+
+          <div class="duty-card d2">
+            <div class="duty-hd">
+              <div class="duty-ico" style="background:rgba(201,168,76,0.1);">⚙️</div>
+              <div class="duty-lbl">Dry Processes</div>
+            </div>
+            <div class="duty-desc">Oversee all dry treatment techniques including mechanical and chemical finishing processes.</div>
+            <div class="duty-tags">
+              <span class="dtag">Whisker</span>
+              <span class="dtag">Scraping</span>
+              <span class="dtag">PP Spray</span>
+              <span class="dtag">Resin Dipping</span>
+              <span class="dtag">Grinding</span>
+              <span class="dtag">3D Crinkle</span>
+            </div>
+          </div>
+
+          <div class="duty-card d3">
+            <div class="duty-hd">
+              <div class="duty-ico" style="background:rgba(200,128,232,0.1);">🎨</div>
+              <div class="duty-lbl">Dyeing Formulation</div>
+            </div>
+            <div class="duty-desc">Develop and optimize dye formulations across a full spectrum of dyeing techniques for varied buyer requirements.</div>
+            <div class="duty-tags">
+              <span class="dtag">Reactive</span>
+              <span class="dtag">Pigment</span>
+              <span class="dtag">Sulphur</span>
+              <span class="dtag">Discharge</span>
+              <span class="dtag">Tie Dye</span>
+            </div>
+          </div>
+
+          <div class="duty-card d4">
+            <div class="duty-hd">
+              <div class="duty-ico" style="background:rgba(64,128,232,0.1);">👥</div>
+              <div class="duty-lbl">Supervision & Training</div>
+            </div>
+            <div class="duty-desc">Support production workers in adapting to new working methods, manage day-to-day activities and ensure adherence to SOPs.</div>
+            <div class="duty-tags">
+              <span class="dtag">Worker Training</span>
+              <span class="dtag">SOP Enforcement</span>
+              <span class="dtag">Team Management</span>
+            </div>
+          </div>
+
+          <div class="duty-card d5">
+            <div class="duty-hd">
+              <div class="duty-ico" style="background:rgba(232,80,64,0.1);">📊</div>
+              <div class="duty-lbl">Quality Reporting</div>
+            </div>
+            <div class="duty-desc">Prepare detailed machine-wise production reports covering quality parameters, process deviations, and corrective actions.</div>
+            <div class="duty-tags">
+              <span class="dtag">Machine Reports</span>
+              <span class="dtag">QC Parameters</span>
+              <span class="dtag">Buyer Standards</span>
+            </div>
+          </div>
+
+          <div class="duty-card d6">
+            <div class="duty-hd">
+              <div class="duty-ico" style="background:rgba(64,184,64,0.1);">🔗</div>
+              <div class="duty-lbl">Cross-Dept. Communication</div>
+            </div>
+            <div class="duty-desc">Facilitate smooth communication across all departmental levels including production, quality, merchandising and management.</div>
+            <div class="duty-tags">
+              <span class="dtag">Coordination</span>
+              <span class="dtag">Production Liaison</span>
+              <span class="dtag">Escalation Mgmt</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div><!-- /main -->
+  </div><!-- /cv-body -->
+
+  <!-- ═══ FOOTER ═══ -->
+  <div class="cv-footer">
+    <div class="footer-decl">
+      I solemnly declare that the information provided in this CV is true and accurate to the best of my knowledge and belief.
+    </div>
+    <div class="footer-sig-wrap">
+      <div class="footer-sig">Md. Abdur Rauf</div>
+      <div class="footer-sig-lbl">Signature &amp; Declaration</div>
+    </div>
+  </div>
+
+</div><!-- /cv-outer -->
+
+<!-- ═══════════════════════════════════════════════
+     AI ASSISTANT WIDGET
+═══════════════════════════════════════════════ -->
+<style>
+/* FAB Button */
+.ai-fab {
+  position: fixed;
+  bottom: 32px; right: 32px;
+  width: 62px; height: 62px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #C9A84C, #0A7070);
+  border: none; cursor: pointer;
+  box-shadow: 0 6px 28px rgba(201,168,76,0.55), 0 2px 8px rgba(0,0,0,0.4);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 9999;
+  transition: transform 0.3s, box-shadow 0.3s;
+  animation: fabBounce 2.5s ease-in-out infinite;
+}
+@keyframes fabBounce {
+  0%,100%{ transform:translateY(0) scale(1); }
+  50%{ transform:translateY(-5px) scale(1.04); }
+}
+.ai-fab:hover { transform:scale(1.1) translateY(-3px); box-shadow:0 10px 36px rgba(201,168,76,0.7); animation:none; }
+.ai-fab svg { width:28px; height:28px; }
+.ai-fab .fab-ping {
+  position:absolute; top:-2px; right:-2px;
+  width:16px; height:16px; border-radius:50%;
+  background:#13AAAA;
+  border:2px solid #06091A;
+  animation:ping 2s ease infinite;
+}
+@keyframes ping {
+  0%,100%{ transform:scale(1); opacity:1; }
+  50%{ transform:scale(1.4); opacity:0.5; }
+}
+
+/* Chat Window */
+.ai-chat-window {
+  position: fixed;
+  bottom: 108px; right: 32px;
+  width: 380px;
+  max-height: 580px;
+  background: linear-gradient(160deg, #0E1E40 0%, #081428 100%);
+  border-radius: 18px;
+  border: 1px solid rgba(201,168,76,0.25);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.7), 0 0 0 1px rgba(255,255,255,0.04), 0 0 40px rgba(201,168,76,0.1);
+  z-index: 9998;
+  display: flex; flex-direction: column;
+  overflow: hidden;
+  transform: scale(0.85) translateY(20px);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.35s cubic-bezier(0.34,1.56,0.64,1), opacity 0.3s ease;
+  transform-origin: bottom right;
+}
+.ai-chat-window.open {
+  transform: scale(1) translateY(0);
+  opacity: 1;
+  pointer-events: all;
+}
+
+/* Chat Header */
+.chat-header {
+  background: linear-gradient(90deg, rgba(201,168,76,0.12), rgba(13,110,110,0.12));
+  border-bottom: 1px solid rgba(201,168,76,0.15);
+  padding: 14px 16px;
+  display: flex; align-items: center; gap: 10px;
+  flex-shrink: 0;
+}
+.chat-avatar {
+  width: 38px; height: 38px; border-radius: 50%;
+  background: linear-gradient(135deg, #C9A84C, #0A7070);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px; flex-shrink:0;
+  box-shadow: 0 2px 10px rgba(201,168,76,0.4);
+}
+.chat-hd-text { flex:1; }
+.chat-hd-name {
+  font-family:'Playfair Display',serif;
+  font-size:0.92rem; font-weight:700; color:#fff;
+  line-height:1;
+}
+.chat-hd-sub {
+  font-size:0.62rem; color:rgba(255,255,255,0.45);
+  letter-spacing:0.08em; margin-top:2px;
+}
+.chat-hd-status {
+  display:flex; align-items:center; gap:5px;
+  font-size:0.62rem; color:#13AAAA; font-weight:600;
+}
+.chat-hd-status::before {
+  content:''; width:6px; height:6px; border-radius:50%;
+  background:#13AAAA; animation:ping 2s infinite;
+}
+.chat-close {
+  width:28px; height:28px; border-radius:50%; border:none;
+  background:rgba(255,255,255,0.07); color:rgba(255,255,255,0.5);
+  cursor:pointer; display:flex; align-items:center; justify-content:center;
+  font-size:14px; transition:all 0.2s; flex-shrink:0;
+}
+.chat-close:hover { background:rgba(255,80,80,0.2); color:#ff8080; }
+
+/* Messages */
+.chat-messages {
+  flex:1; overflow-y:auto; padding:14px;
+  display:flex; flex-direction:column; gap:10px;
+  max-height: 350px;
+  scroll-behavior: smooth;
+}
+.chat-messages::-webkit-scrollbar { width:4px; }
+.chat-messages::-webkit-scrollbar-track { background:transparent; }
+.chat-messages::-webkit-scrollbar-thumb { background:rgba(201,168,76,0.3); border-radius:2px; }
+
+.msg {
+  display:flex; gap:8px; align-items:flex-end;
+  animation: msgSlide 0.3s ease both;
+}
+@keyframes msgSlide { from{opacity:0;transform:translateY(8px);} to{opacity:1;transform:translateY(0);} }
+
+.msg.user { flex-direction:row-reverse; }
+
+.msg-avatar {
+  width:28px; height:28px; border-radius:50%; flex-shrink:0;
+  display:flex; align-items:center; justify-content:center; font-size:13px;
+  margin-bottom:2px;
+}
+.msg.bot .msg-avatar { background:linear-gradient(135deg,#C9A84C,#0A7070); }
+.msg.user .msg-avatar { background:linear-gradient(135deg,#1A3560,#0E2448); border:1px solid rgba(201,168,76,0.3); font-size:11px; color:rgba(255,255,255,0.7); }
+
+.msg-bubble {
+  max-width: 82%;
+  padding: 10px 13px;
+  border-radius: 14px;
+  font-size: 0.8rem;
+  line-height: 1.6;
+  font-weight: 400;
+}
+.msg.bot .msg-bubble {
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.08);
+  color: rgba(255,255,255,0.85);
+  border-bottom-left-radius: 4px;
+}
+.msg.user .msg-bubble {
+  background: linear-gradient(135deg, rgba(201,168,76,0.22), rgba(13,110,110,0.22));
+  border: 1px solid rgba(201,168,76,0.2);
+  color: rgba(255,255,255,0.9);
+  border-bottom-right-radius: 4px;
+}
+
+/* Typing indicator */
+.typing-dots {
+  display:flex; gap:4px; align-items:center; padding:4px 2px;
+}
+.typing-dots span {
+  width:6px; height:6px; border-radius:50%;
+  background: var(--gold);
+  animation: typingDot 1.2s ease infinite;
+}
+.typing-dots span:nth-child(2){animation-delay:0.2s;}
+.typing-dots span:nth-child(3){animation-delay:0.4s;}
+@keyframes typingDot { 0%,100%{transform:translateY(0);opacity:0.4;} 50%{transform:translateY(-5px);opacity:1;} }
+
+/* Quick Suggestions */
+.chat-suggestions {
+  padding: 8px 14px 4px;
+  display:flex; flex-wrap:wrap; gap:5px;
+  flex-shrink:0;
+  border-top: 1px solid rgba(255,255,255,0.05);
+}
+.sugg-chip {
+  font-size:0.65rem; font-weight:600;
+  padding:4px 10px; border-radius:20px;
+  background:rgba(201,168,76,0.08);
+  border:1px solid rgba(201,168,76,0.2);
+  color:rgba(255,255,255,0.65);
+  cursor:pointer; transition:all 0.2s;
+  white-space:nowrap;
+}
+.sugg-chip:hover { background:rgba(201,168,76,0.18); border-color:rgba(201,168,76,0.4); color:#fff; }
+
+/* Input Area */
+.chat-input-area {
+  padding: 12px 14px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  display: flex; gap: 8px; align-items: flex-end;
+  flex-shrink: 0;
+  background: rgba(0,0,0,0.15);
+}
+.chat-input {
+  flex:1; background:rgba(255,255,255,0.07);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:12px; padding:9px 13px;
+  font-size:0.8rem; color:rgba(255,255,255,0.9);
+  font-family:'Outfit',sans-serif;
+  resize:none; min-height:38px; max-height:90px;
+  outline:none; transition:border-color 0.2s;
+  line-height:1.5;
+}
+.chat-input::placeholder { color:rgba(255,255,255,0.3); }
+.chat-input:focus { border-color:rgba(201,168,76,0.4); background:rgba(255,255,255,0.09); }
+.chat-send {
+  width:38px; height:38px; border-radius:12px;
+  background:linear-gradient(135deg,#C9A84C,#8B6520);
+  border:none; cursor:pointer; flex-shrink:0;
+  display:flex; align-items:center; justify-content:center;
+  transition:all 0.2s; box-shadow:0 3px 10px rgba(201,168,76,0.35);
+}
+.chat-send:hover { transform:scale(1.08); box-shadow:0 5px 16px rgba(201,168,76,0.5); }
+.chat-send:disabled { opacity:0.45; cursor:not-allowed; transform:none; }
+.chat-send svg { width:16px; height:16px; fill:white; }
+
+/* Resize handle label */
+.chat-footer-label {
+  text-align:center; padding:6px;
+  font-size:0.58rem; color:rgba(255,255,255,0.2);
+  letter-spacing:0.1em;
+}
+</style>
+
+<!-- FAB -->
+<button class="ai-fab" onclick="toggleChat()" title="Ask about Abdur Rauf">
+  <div class="fab-ping"></div>
+  <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 2a9 9 0 0 1 9 9c0 3.5-2 6.5-5 8l1 3-4-1.5A9 9 0 1 1 12 2z"/>
+    <circle cx="8.5" cy="11" r="1" fill="white" stroke="none"/>
+    <circle cx="12" cy="11" r="1" fill="white" stroke="none"/>
+    <circle cx="15.5" cy="11" r="1" fill="white" stroke="none"/>
+  </svg>
+</button>
+
+<!-- Chat Window -->
+<div class="ai-chat-window" id="aiChatWindow">
+  <div class="chat-header">
+    <div class="chat-avatar">🤖</div>
+    <div class="chat-hd-text">
+      <div class="chat-hd-name">Rauf's CV Assistant</div>
+      <div class="chat-hd-sub">POWERED BY CLAUDE AI</div>
+    </div>
+    <div class="chat-hd-status">Online</div>
+    <button class="chat-close" onclick="toggleChat()">✕</button>
+  </div>
+
+  <div class="chat-messages" id="chatMessages">
+    <div class="msg bot">
+      <div class="msg-avatar">🤖</div>
+      <div class="msg-bubble">
+        👋 Hello! I'm Rauf's AI assistant. I can answer any questions about his professional background, skills, experience, and qualifications. What would you like to know?
+      </div>
+    </div>
+  </div>
+
+  <div class="chat-suggestions" id="chatSuggestions">
+    <span class="sugg-chip" onclick="askSuggestion(this)">What is his current role?</span>
+    <span class="sugg-chip" onclick="askSuggestion(this)">Which buyers has he worked with?</span>
+    <span class="sugg-chip" onclick="askSuggestion(this)">What are his key skills?</span>
+    <span class="sugg-chip" onclick="askSuggestion(this)">Tell me about his innovation</span>
+    <span class="sugg-chip" onclick="askSuggestion(this)">What dyeing techniques does he know?</span>
+    <span class="sugg-chip" onclick="askSuggestion(this)">His education background?</span>
+  </div>
+
+  <div class="chat-input-area">
+    <textarea class="chat-input" id="chatInput" placeholder="Ask anything about Abdur Rauf…" rows="1"
+      onkeydown="if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();sendMessage();}"
+      oninput="autoResize(this)"></textarea>
+    <button class="chat-send" id="sendBtn" onclick="sendMessage()">
+      <svg viewBox="0 0 24 24"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+    </button>
+  </div>
+  <div class="chat-footer-label">ASK ANYTHING • POWERED BY CLAUDE</div>
+</div>
+
+<script>
+const CV_CONTEXT = `
+You are an AI assistant embedded in the professional CV of MD. ABDUR RAUF, a Textile Engineer specializing in Garment Washing & Dyeing with 8.5 years of experience. Answer questions ONLY about him based on the following data. Be concise, professional, and friendly. Use bullet points when listing multiple items. Keep answers under 120 words unless a detailed explanation is truly needed.
+
+FULL CV DATA:
+NAME: Md. Abdur Rauf
+TITLE: Textile Engineer (Garment Washing & Dyeing)
+LOCATION: Dholessor WASA Staff Quarter, Shyampur, Dhaka-1204, Bangladesh
+PHONE: +880 1928-212314
+EMAIL: Abdurrauf205@gmail.com
+TOTAL EXPERIENCE: 8 Years 6 Months
+DATE OF BIRTH: 15 February 1994
+GENDER: Male
+NATIONALITY: Bangladeshi
+RELIGION: Islam
+FATHER: Md. Amir Hossain
+MOTHER: Rubia Begum
+PERMANENT DISTRICT: Pabna
+
+EDUCATION:
+- PGD (Post Graduate Diploma) in Garments Business — IBA, University of Dhaka — Currently Pursuing (Ongoing)
+- BSc in Textile Engineering — Daffodil International University (DIU), 2016 — CGPA 3.14
+- HSC (Science) — GPA 3.90
+- SSC (Science) — GPA 4.44
+
+WORK EXPERIENCE (Total: 8 years 6 months):
+1. Sr. Executive — Washing Unit, Fakir Apparels Ltd., Enayetnagar, Fatullah, Narayangonj (16th November 2024 – Present) [CURRENT JOB]
+2. Sr. Officer — Washing Unit, Fakir Fashion Ltd., Dohargoan, Baliapara, Rupgonj, Narayangonj (5th August 2023 – 14th November 2024)
+3. Production Officer — Islam Knit Designs Ltd., Islam Group, Zarun, Konabari, Gazipur (16th February 2022 – 25 July 2023)
+4. Assistant Production Officer — Hamza Washing and Garments Dyeing Plant, DBL Group, Nayapara, Kashimpur, Gazipur (21st November 2017 – 10th January 2022)
+
+GLOBAL BUYERS HANDLED (17 buyers):
+H&M, ZARA INDITEX, BURBERRY, COS, ARKET, C&A, S.OLIVER, ESPRIT, NEXT, MANGO, PRIMARK, NEW LOOK, VOLCOM, LC WAIKIKI, OTTO, GB, STANLEY STELLA
+
+CORE COMPETENCIES:
+- Advanced Garment Washing & Finishing Techniques
+- Sustainable Chemical & Water Resource Management
+- EU & Global Buyer Quality Compliance
+- Production Planning & Throughput Optimization
+- Technical Costing & Feasibility Analysis
+- SOP Development & Process Standardization
+- Natural Mordant R&D & Industrial Scaling
+- Cross-Departmental Supervision & Reporting
+
+TECHNICAL EXPERTISE:
+Wet Processing: Enzyme Wash, Stone Enzyme Wash, Acid Wash, Bleaching, Potassium Wash, Towel Wash, Super White Wash, Random Wash, Potassium Super White
+Dry Processing: Whisker, PP Spray, Resin Dip, Grinding, 3D Crinkle, Scraping, Tagging, Potassium Permanganate Spray, Crumpling, Damage Control
+Dyeing: Reactive Dyeing, Direct Dyeing, Pigment Dyeing, Sulphur Dyeing, Dischargeable Dyeing, Cool Pigment Dye, Dip Dye, Tie Dye
+
+KEY INDUSTRIAL ACHIEVEMENT:
+Project: Industrial-Scale Natural Mordant Development and Bulk Production at Fakir Apparels Ltd., Narayanganj
+- Successfully developed natural mordants from betel nut, banana peel, and guava leaves
+- Implemented process at industrial scale from lab trials to bulk production
+- Achieved stable shade fixation and reproducibility for commercial garment washing
+- Reduced dependency on synthetic mordants, supporting buyer sustainability goals (GAP, H&M, ZARA, COS, Stanley Stella)
+
+KEY DUTIES:
+- Wet Processes: Monitor garment wash, enzyme wash, stone enzyme wash, bleaching, potassium wash, towel wash, super white wash, random wash, acid wash
+- Dry Processes: Whisker, scraping, tagging, grinding, damage control, potassium permanganate spray, resin spray, resin dipping, crumpling
+- Dyeing Formulation: Reactive, direct, pigment, sulphur, dischargeable, cool pigment, dip dye, tie dye
+- Supervision: Support workers in adapting to new methods, manage activities
+- Communication: Facilitate cross-departmental communication
+- Reporting: Prepare machine-wise quality parameter reports
+
+If someone asks anything not related to Abdur Rauf's CV, politely say you can only answer questions about his professional profile.
+`;
+
+let chatOpen = false;
+let isLoading = false;
+const messages = [];
+
+function toggleChat() {
+  chatOpen = !chatOpen;
+  document.getElementById('aiChatWindow').classList.toggle('open', chatOpen);
+  if (chatOpen) {
+    setTimeout(() => document.getElementById('chatInput').focus(), 350);
+  }
+}
+
+function autoResize(el) {
+  el.style.height = 'auto';
+  el.style.height = Math.min(el.scrollHeight, 90) + 'px';
+}
+
+function askSuggestion(el) {
+  const text = el.textContent;
+  document.getElementById('chatInput').value = text;
+  document.getElementById('chatSuggestions').style.display = 'none';
+  sendMessage();
+}
+
+function appendMessage(role, text) {
+  const container = document.getElementById('chatMessages');
+  const div = document.createElement('div');
+  div.className = 'msg ' + role;
+  div.innerHTML = `
+    <div class="msg-avatar">${role === 'bot' ? '🤖' : '👤'}</div>
+    <div class="msg-bubble">${text.replace(/\n/g,'<br>').replace(/\*\*(.*?)\*\*/g,'<strong>$1</strong>').replace(/^• /gm,'• ')}</div>
+  `;
+  container.appendChild(div);
+  container.scrollTop = container.scrollHeight;
+  return div;
+}
+
+function showTyping() {
+  const container = document.getElementById('chatMessages');
+  const div = document.createElement('div');
+  div.className = 'msg bot'; div.id = 'typingIndicator';
+  div.innerHTML = `<div class="msg-avatar">🤖</div><div class="msg-bubble"><div class="typing-dots"><span></span><span></span><span></span></div></div>`;
+  container.appendChild(div);
+  container.scrollTop = container.scrollHeight;
+}
+
+function hideTyping() {
+  const el = document.getElementById('typingIndicator');
+  if (el) el.remove();
+}
+
+async function sendMessage() {
+  if (isLoading) return;
+  const input = document.getElementById('chatInput');
+  const userText = input.value.trim();
+  if (!userText) return;
+
+  input.value = '';
+  input.style.height = 'auto';
+  document.getElementById('chatSuggestions').style.display = 'none';
+
+  appendMessage('user', userText);
+  messages.push({ role: 'user', content: userText });
+
+  isLoading = true;
+  document.getElementById('sendBtn').disabled = true;
+  showTyping();
+
+  try {
+    const response = await fetch('https://api.anthropic.com/v1/messages', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        model: 'claude-sonnet-4-20250514',
+        max_tokens: 1000,
+        system: CV_CONTEXT,
+        messages: messages
+      })
+    });
+
+    const data = await response.json();
+    hideTyping();
+
+    const reply = data.content && data.content[0] && data.content[0].text
+      ? data.content[0].text
+      : '⚠️ Sorry, I couldn\'t retrieve a response right now. Please try again.';
+
+    messages.push({ role: 'assistant', content: reply });
+    appendMessage('bot', reply);
+
+  } catch (err) {
+    hideTyping();
+    appendMessage('bot', '⚠️ Connection issue. Please check your internet and try again.');
+  }
+
+  isLoading = false;
+  document.getElementById('sendBtn').disabled = false;
+  document.getElementById('chatInput').focus();
+}
+</script>
+
+</body>
+  </html>
